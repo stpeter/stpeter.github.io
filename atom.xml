@@ -9,7 +9,15 @@
   <tagline>The journal of Peter Saint-Andre - philosopher, technologist, musician.</tagline>
   <id>https://stpeter.im/journal/</id>
   <copyright>https://creativecommons.org/publicdomain/zero/1.0/</copyright>
-  <modified>2026-12-20</modified>
+  <modified>2026-12-23</modified>
+  <entry>
+    <title>Almond Torte Recipe</title>
+    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2104.html"/>
+    <id>tag:stpeter.im,2104</id>
+    <issued>2026-12-23</issued>
+    <modified>2026-12-23</modified>
+    <summary>When I get invited over to visit with friends and neighbors, I often make almond torte because not only is it delicious but it's also gluten free. I got this recipe from a cousin of mine in Canada and modified it somewhat. A few folks of my acquaintance have asked me how to make it, so here's the recipe....</summary>
+  </entry>
   <entry>
     <title>Eudemian Ethics II.11</title>
     <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2103.html"/>
@@ -49,13 +57,5 @@
     <issued>2026-11-30</issued>
     <modified>2026-11-30</modified>
     <summary>(Previous: Eudemian Ethics II.7.)...</summary>
-  </entry>
-  <entry>
-    <title>Eudemian Ethics II.7</title>
-    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2098.html"/>
-    <id>tag:stpeter.im,2098</id>
-    <issued>2026-11-23</issued>
-    <modified>2026-11-23</modified>
-    <summary>(Previous: Eudemian Ethics II.6.)...</summary>
   </entry>
 </feed>
