@@ -9,7 +9,15 @@
   <tagline>The journal of Peter Saint-Andre - philosopher, technologist, musician.</tagline>
   <id>https://stpeter.im/journal/</id>
   <copyright>https://creativecommons.org/publicdomain/zero/1.0/</copyright>
-  <modified>2026-12-26</modified>
+  <modified>2026-12-27</modified>
+  <entry>
+    <title>Aristotle Project Update</title>
+    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2107.html"/>
+    <id>tag:stpeter.im,2107</id>
+    <issued>2026-12-27</issued>
+    <modified>2026-12-27</modified>
+    <summary>Over the last four months I've been posting one chapter a week from my in-progress translation of Aristotle's Eudemian Ethics. However, because of real-life pursuits I've fallen behind on my translating activities, which means I'll need to pause that serial publication here at the end of Book II. Hopefully I'll return to translating Books III-VIII sometime in the new year, but translating such a dense and difficult text is a slow process so it might take me a few years to finish the job....</summary>
+  </entry>
   <entry>
     <title>Always Be Courting!</title>
     <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2106.html"/>
@@ -49,13 +57,5 @@
     <issued>2026-12-14</issued>
     <modified>2026-12-14</modified>
     <summary>(Previous: Eudemian Ethics II.9.)...</summary>
-  </entry>
-  <entry>
-    <title>Gracious Receiving</title>
-    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2101.html"/>
-    <id>tag:stpeter.im,2101</id>
-    <issued>2026-12-07</issued>
-    <modified>2026-12-07</modified>
-    <summary>Last year around this time I initiated an intermittent thread of reflection on giving and receiving, in which I identified freehearted giving as the "active" aspect of loving and gracious receiving as the "passive" aspect. Although I agree with José Ortega y Gasset that a certain kind of courage is required to brave the passionate whirlwind of freehearted giving, more and more I am also coming to see that a perhaps different kind of courage is required to open yourself up to gracious receiving....</summary>
   </entry>
 </feed>
