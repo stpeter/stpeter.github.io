@@ -9,7 +9,15 @@
   <tagline>The journal of Peter Saint-Andre - philosopher, technologist, musician.</tagline>
   <id>https://stpeter.im/journal/</id>
   <copyright>https://creativecommons.org/publicdomain/zero/1.0/</copyright>
-  <modified>2026-12-27</modified>
+  <modified>2026-12-28</modified>
+  <entry>
+    <title>2026 Readings</title>
+    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2108.html"/>
+    <id>tag:stpeter.im,2108</id>
+    <issued>2026-12-28</issued>
+    <modified>2026-12-28</modified>
+    <summary>Last year I read 116 books, this year only 61. After my wife Elisa passed away in early February, understandably I wasn't in the mood for reading or indeed for much of anything else. Sometime around June I started to read philosophy again, over the summer I read some poetry (mostly by my friend Dave Jilk), and in September I began to read some relatively light fiction, specifically all the novels of Jane Austen (so delightful yet surprisingly philosophical), four novels by Willa Cather, and recently The Lord of the Rings by J.R.R. Tolkien. However, heavier fare might still need to wait: part of me yearns to expose myself to the likes of Moby-Dick and Invisible Man, but part of me still isn't emotionally ready for such stories....</summary>
+  </entry>
   <entry>
     <title>Aristotle Project Update</title>
     <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2107.html"/>
@@ -49,13 +57,5 @@
     <issued>2026-12-20</issued>
     <modified>2026-12-20</modified>
     <summary>(Previous: Eudemian Ethics II.10.)...</summary>
-  </entry>
-  <entry>
-    <title>Eudemian Ethics II.10</title>
-    <link type="text/html" rel="alternate" href="https://stpeter.im/journal/2102.html"/>
-    <id>tag:stpeter.im,2102</id>
-    <issued>2026-12-14</issued>
-    <modified>2026-12-14</modified>
-    <summary>(Previous: Eudemian Ethics II.9.)...</summary>
   </entry>
 </feed>
